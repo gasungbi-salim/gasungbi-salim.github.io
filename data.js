@@ -9,47 +9,37 @@
    마지막 항목 뒤에 쉼표가 있어도 됩니다.
 */
 window.PAGE_DATA = {
-  products: [
-    {
-      n: 3,
-      name: "예시 상품 3",
-      note: "100g당 OOO원 · 12/14 기준",
-      url: "#",
-      image: "assets/thumb-3.svg",
-    },
-    {
-      n: 2,
-      name: "예시 상품 2",
-      note: "1개당 OOO원 · 12/14 기준",
-      url: "#",
-      image: "assets/thumb-2.svg",
-    },
-    {
-      n: 1,
-      name: "예시 상품 1",
-      note: "100ml당 OOO원 · 12/14 기준",
-      url: "#",
-      image: "assets/thumb-1.svg",
-    },
-  ],
+  products: [],
   channels: [
     {
       id: "youtube",
       name: "유튜브",
-      note: "채널 주소로 바꿔 주세요",
-      url: "https://www.youtube.com/",
+      note: "",
+      url: "https://www.youtube.com/channel/UCfBezQKsviPRD9uyQRPkROA",
     },
     {
       id: "instagram",
       name: "인스타그램",
-      note: "프로필 주소로 바꿔 주세요",
-      url: "https://www.instagram.com/",
+      note: "",
+      url: "https://www.instagram.com/godkaufmann/",
     },
     {
       id: "threads",
       name: "스레드",
-      note: "프로필 주소로 바꿔 주세요",
-      url: "https://www.threads.net/",
+      note: "",
+      url: "https://www.threads.com/@godkaufmann",
+    },
+    {
+      id: "naver",
+      name: "네이버 블로그",
+      note: "",
+      url: "https://blog.naver.com/bestkaufmann",
+    },
+    {
+      id: "tistory",
+      name: "티스토리",
+      note: "",
+      url: "https://kaufmann.tistory.com",
     },
   ],
 };
