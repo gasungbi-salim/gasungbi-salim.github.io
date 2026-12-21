@@ -11,6 +11,34 @@
 window.PAGE_DATA = {
   products: [
     {
+      n: 8,
+      name: "루노르 사각 미끄럼방지 스티커 20개",
+      note: "1개당 660원 · 12/21 기준",
+      url: "https://link.coupang.com/a/jE5XRUWJ8S",
+      image: "https://ads-partners.coupang.com/image1/2zGWMkdA3JnYnKHJ23g2zefXQl9QAbyoTcTYVQXUAHKmyZ_yuPVNj-x342LupZKtc5WYXgeUWnIB2WDl3DMTTEL3oEmJZ2cUMLvhE8wy5B5cnHOs-hvsLQyg_r6fiaTS-DAqOoE63myPhgzIbCh4RMSSXz0qGM5u-eITuvP9IBOP9q0vbifcBkf5FK7cHzawPbH7oYAC6r9FbwR6OD-P8_DZcc6NdiGASr_ArHSG2MHjcc2h8baxmSSOmtMzdZA1iyNzQLgzYxxS9CerDI-KwQdCpeZ6xxnR0f_xUxZ9BkxC46Y5agbdW5t4DxIhlg28EGENXG2fNlqyO1kbWwQDU_7TJNB8d1NYffYj3gyaIfKntJEGPx_b6BRqKPdhSt0HYm-dwKWtOxSdou6xw-krke_gYgBaN0SnfZAUxuc3M-NDADKKnDZl6gPVF3Im5GU-XUV1Mffc2Si_Bztb066AHcoLL06nXnuptekmd1OJF66eOgw-whDrkf9kzvwTgx2GoGOy4Fzg73kvyWYHa07-G5Tt5QJvKAE=",
+    },
+    {
+      n: 7,
+      name: "디네이브 미끄럼방지 욕실 스티커 40개",
+      note: "1개당 505원 · 12/21 기준",
+      url: "https://link.coupang.com/a/jE5XRPNUZ2",
+      image: "https://ads-partners.coupang.com/image1/lbTM4zYeywSl6y_6lXSMMAIvTnE_dvTQEh43pBHy3yVgpfdt9_n5HjYmVlFbNtxtwrgggGX6OAChr7y9e4jzO0mMf46VaxmCIlfuh7G7FnKga0byJAAy94yNkEEBweNxAXsPtyL1rwhVNUNHYk9akVDXbuHk2kbkgvx1d9suYm-hbi-z-JjAdBYEhwFFkvvQIDYQxO3GynpAduUXzkJxEQ7rQdCgXy8iufSoYJ6v02MtRCq4eDA527a7O55h6DMAL--GWeGnZJLAxgpvKqKO18sRlKWOr_OIraJGUk8pClwvqXAowN9xJnrVyBZ9ZxwVi6-SC1JYB2b6o3WYY-9wtXlZYzqyYYzUzPNFIQV1NLWsrXyJ9unHizgvRkhT3wmXZ_ConkaEiPNkn31aEpD_dCxrWqLoyXTNINNuJfJjWg09PR-sN6IqqGWSPyY1vyviJssTybX-5tmlMSYG8TLPpI6dcP-INbt8pRs6ajZQcvIkdFu5ZZiEPkrbdNaypQ5dJdYqw-zsUnYQi91C9vugkbDycpDGNuFB",
+    },
+    {
+      n: 6,
+      name: "Daybyday 스텐 안전손잡이 직경 3.2cm",
+      note: "1개 8,200원 · 12/21 기준",
+      url: "https://link.coupang.com/a/jE5XRK4z4S",
+      image: "https://ads-partners.coupang.com/image1/ghVW8lE-cNrgvnzOgmzum7JNgzb4vd73QNyl0qUxNuUbAJ76TN1NEe4BT5mlZYMNsYSMaX-wij1k0GnR-R-VXKvkXRw2MpFkBba1YJFrkpaGSR07sROYzbofZidpMBpJ8JKhqcy5yDunSEah0BgrZoZfFwW8CamuShptb8PeViyD7b1Fyr6Gg_1pR6sJsNwjrSkGkBlv3dcuuMQsfv-02ESSwKyQ8f7cpFx1dovsbvCpTQgprOiUCoUxwphvg_XkZ4_ZqHMGkQol5pUjqk5lLuQhZ7GSNF8kLIM4qifV07hzNngfU7CeupLXAjPdq0xVPu2ql48isBLpM6PFvCldRi4cIKGUt_dCdRVBzMbUSJGMaTQ3dpT2_Pe3GJcpyUY-g3B8DdAySjuqG7uUeMCWnk1MOMVc8CMJV1cB_33ehXwjK5ZYmsLIf08ZK7eULbsx4OqBAqtz2Mpbj0iBiv2g-7T2Tk43nUkN_mh_UDxTcm79Fovgak0sTpQBL5pyohghV2jJrwVLDks90J6ywtbg4hPS0Q==",
+    },
+    {
+      n: 5,
+      name: "디모어 ABS 흡착식 욕실 안전손잡이 2개",
+      note: "1개당 6,855원 · 12/21 기준",
+      url: "https://link.coupang.com/a/jE5XRE3cRg",
+      image: "https://ads-partners.coupang.com/image1/-Yr_hsGSTfdZLQ7n-UGJY4ddObAc3q3J-LnasTJmjJccuLrjYjGBBwr2xR_GZO51mJAQp5olVxYLxoBLj_bkasRrkkMTzJDjT06qtXo0OWlBjdWz6BeF85dJ9NDF8PGyxnKVu90lHVo3dFNBljr6R4mWF6noOkOMg9fEO4btfTq3QWKzczR2lSxi8Yjcsv8bq0pAM-61Msc75Jj1Q0xoXhRYF8wIrR0ZaDePuiRdmbZmbneHwDAvyJsTGuxEFNgD2iG-H1sQI6ZSC57qlyNkac9if_iNLo_DW7gVJFCmizgF78kUVHaRgUz_wU2Y1zH37bg_EZOMox2DFmOIhTN9BoMcR-VB77Pu4TYe91DahjW9JNIG7j5agW2TXD2D0N40CSzEPupcbIAB6EaM7xXFrbJxq8VhtDwk9xzNSxJEXdOPUUPhtecMlTrhWIl5OVK5yJAK07-7uy0GxVTB38wfq1pWdFouDZG9ZfPrgrRYxNHIlRlxFLXfGfI0I6E1Fzk7fmN0FTRXYnV1csaWnxciU93B5ku3rZahD23kxzm8A1KnyEJaJggMOuCr6xdFI8P1I7xHWi5lbjdkt1GePZW-KistccSH_tJDXa2VOR5jbMAGd5euwl7bWKF7po4GHVlVJ--URDbB",
+    },
+    {
       n: 4,
       name: "오런 대광 고무장갑 핑크 중(M) 10개",
       note: "1켤레당 1,358원 · 12/20 기준",
