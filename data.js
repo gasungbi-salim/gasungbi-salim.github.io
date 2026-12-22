@@ -11,6 +11,34 @@
 window.PAGE_DATA = {
   products: [
     {
+      n: 12,
+      name: "코멧 포켓형 손난로 핫팩 100g 60개",
+      note: "1개당 약 275원 · 12/22 기준",
+      url: "https://link.coupang.com/a/jGKJ4myCya",
+      image: "https://ads-partners.coupang.com/image1/9o8vjyBF3W99nbRn9v_3b6VputH_Zs1RtBo7LNAfLfY3EKc7Z1XUhtosOCLdzGdg_kWKBGdigp3Vlb4ISxVZo3_R6T82ApaYI9W-LmB4WLx4_g-sMtQb4b_nuZsZAI35VyPDpVVr-7dyWijV_ttdWfaR5edsks_NPpwDku9aIOck_DiGv0qogRQx4yS3XKAOzYbM-dGkwkWbtz4kjj450ejTTvOlsrrHVDiukXQcys1nUfUwaAb6fT-3xHu9TCKiFduB9hqY14EvBfKGE0OFT4KbLWPHareLvM2Ebv2_maVD0dqKSYzcltCaTY6RVJ7h3KZxi_WR4Xpvq4HYqlwHe_Fh_j6bHD20jDK029rQVanCN1jtSILJ0kGzUBCsBM7PpU772yqaTgul22r0iv6oVeIU5fGCp0sNZShG9OPhjpWW62KFUvu849pi9DJiOFnHT9wasSL4272-dF9uEAzieVs4oi8bLTLhwxg8e_AGNBx9GxoSCzNREyy8S5i2WZrk_lRiSH9fepgDQ6NPWtnIygwZju-rkfw=",
+    },
+    {
+      n: 11,
+      name: "온종일화롯불 포켓형 핫팩 100g 60개",
+      note: "1개당 225원 · 12/22 기준",
+      url: "https://link.coupang.com/a/jGKJS7S83U",
+      image: "https://ads-partners.coupang.com/image1/IO1le_t7n0ebk4_FIOgzExRoG9D1dUM9zqvKfghoa2pDggrwp_GOCp_6W8CTfZ3phIT7PbCi-6fnVke4xpadoHPS4B2fIb2LRssfAz2Yal_gmaw8fIG6bQnpfNhfT0FRNCF-EedJQWsJ_6qIDHTVCztHMG6OeYNUHkRNzBA21Mzca4c08QANAcxChAdHMEzBvKJbATSWb6sd0V82zfHzu0AU04qgU5bscsS8hjZLzCdo3Df9fBb3iM0ja_umeEN2WAN7jZUD3N21p0p36wvVBEpTO1uB37VPJXjzusjgiKU3OzqvD6DibBYK5OSdPHMLjbPBThRA66Xwh3_u2GFMiQEUaCBiG-_pTpXlIZKrsbSqxaOOxsUpMpmCBwgiFCxULm27RJe3giZLBX-D_o6fdxuEq8VQWEP_g67noE2yQbeD7kofSCijAv2ecu0jPpOSMyePxtc-Dv8LofRjEFyAqiRpPmJxD4NFeXCVRA6KI80ddR7xiwq8-94YE4DE-4cf5v8hywKSXPZm-JYNGQkKT8gcHtQ=",
+    },
+    {
+      n: 10,
+      name: "탐사 샘물 무라벨 2L 36개",
+      note: "1L당 약 222원 · 12/22 기준",
+      url: "https://link.coupang.com/a/jGKJmG6Mqy",
+      image: "https://ads-partners.coupang.com/image1/scV_YSW7U8QkrO-isZsd_W0iQqkP8x5Lf-WzW2o7SLe6klLv1Jr9glEqIk1YAP-fLL4ttua4iLhwwyT-qKy7RXS00VOfcJAEZ6VeBf_tqMBVRQCjw80SPCbitBSlEkgYfT3igluaxS_aPMmaFp6uOOl6RnLAU3aQVJWjfZ3YRdmhVlJwb6X4nPrr7KlIvTdfR0sgk7ckt6du1sD0vLG2-HKQLlY_kE35iMsi56s-8I_n1n0L6oSb_hPpwkNtL4mwXDvQRi8PRZPcSFBJNRFFNKtp9ZCVin9B92jXH83leW3NE5eUQhvxloYfha9EheMoxA4bggKLbYzUdnFcLdYbPLw0RDISgRjAbMri9AWNl6VIucP26fZMQVTe6sTtLiYsUzi8t62jgpdHfMM0P8KPGZCLAj5rDwZ7o3uslqqI5V3WygvFpQDWSsatscHumV8rB_UVaKzYjAHthikNrBscrPa8Zkl3LSmSzeTp8PmYXGMf1OyygbBlsGDMUtBfyGfxCAHV7o05YuwNWaU6_fGpTBGvbg==",
+    },
+    {
+      n: 9,
+      name: "미라클 샘물 무라벨 2L 36개",
+      note: "1L당 약 221원 · 12/22 기준",
+      url: "https://link.coupang.com/a/jGKJbSTNwy",
+      image: "https://ads-partners.coupang.com/image1/j_myWYF9JwDCCvZKjyUpdtKQnJrQVTsjEbbeLFXFrZeMb_dpnUXKdAExyAzM7yXFLFiMEj24wDyNSMhoKtN7ZFwqya_PovBuuUaO2NYgizs6obcEOC0n1BcwMcDefs_aMi36aWzPvDREPWxmWyN3e2q9-QZRkHIAtVNsTryP4GC76aRUKWs08nWZYpEeyHQeXZJrGhn_MAExG2nPq0h9jxwG7MKLy_kUvwDnt4Ykq5oQrOZNBuj8rssCrwfuvtJr0ZgcEtFBw_fQe7oktevzxCP0e6isY8rb6c6K9Q2lTT-wZc0Nr_UXexGypPPBXbmCOYY5NC2uvu9neqp0I4PdmIrKlVqPRB1_WJkrh4fDbkfeiqhBNdJy9hJBez7YwVqQDvXfCHQRBSE7SU9eD31V33NZO51lldhUahLIH4Fg5LNvS11oDofqPjMZayVKhGCsAQqZIgT2HFLyx6UCMRTtkIE_ELBA7EWPpfCb65be53VdhE16_o0Mx7bkTSOJJl49SsiRuuZzbU2hVe8KbJBwhBJBRE_r-uKf-F5EMMkrW2t7iw==",
+    },
+    {
       n: 8,
       name: "루노르 사각 미끄럼방지 스티커 20개",
       note: "1개당 660원 · 12/21 기준",
