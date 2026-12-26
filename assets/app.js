@@ -68,6 +68,7 @@
         note: String(item.note || "").trim(),
         url: safeUrl(item.url),
         image: safeImg(item.image),
+        blog: String(item.type || "").trim().toLowerCase() === "blog",
       });
     });
     out.sort(function (a, b) { return b.n - a.n; });
@@ -116,7 +117,8 @@
       link.id = String(item.n);
       link.href = item.url;
       link.target = "_blank";
-      link.rel = "sponsored noopener";
+      link.rel = item.blog ? "noopener" : "sponsored noopener";
+      if (item.blog) link.classList.add("is-blog");
       if (item.n === current) link.setAttribute("aria-current", "true");
 
       badge.dataset.digits = String(Math.min(digits, 4));
